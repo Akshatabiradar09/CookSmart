@@ -10,3 +10,10 @@ dist/
 .vscode/settings.json
 .idea/
 .vercel/
+
+# Ignore logs and private environment files
+server.err
+server.out
+.env
+.env.*
+!.env.example
